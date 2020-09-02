@@ -1,4 +1,4 @@
 1.[Home](https://shescoding/projects-platform-frontend/wiki)
-+ [<FirstPageName>](https://github.com/shescoding/projects-platform-frontend/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/shescoding/projects-platform-frontend/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/shescoding/projects-platform-frontend/wiki/<ThirdPageName>)
++ [Mac Setup](https://github.com/shescoding/projects-platform-frontend/wiki/macsetup)
++ [Linux(Ubuntu) Setup](https://github.com/shescoding/projects-platform-frontend/wiki/<SecondPageName>)
++ [Windows Setup](https://github.com/shescoding/projects-platform-frontend/wiki/<ThirdPageName>)
