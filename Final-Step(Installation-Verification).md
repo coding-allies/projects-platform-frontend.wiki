@@ -1,0 +1,1 @@
+# Please follow these steps to check if you have installed all the apps.
