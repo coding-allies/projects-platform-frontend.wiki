@@ -18,4 +18,4 @@ If you'd like to shut down your database server, you can run:
 
 ### <p id="final-steps">Final Steps</p>
 
-When you are finished installing the Heroku CLI and PostgreSQL, please move here to complete your final steps
+When you are finished installing the Heroku CLI and PostgreSQL, please move [Here](full-URL-of-wiki-page) to complete your final steps
