@@ -2,3 +2,4 @@
 + [Mac Setup](https://github.com/shescoding/projects-platform-frontend/wiki/Mac-Setup)
 + [Linux(Ubuntu) Setup](https://github.com/shescoding/projects-platform-frontend/wiki/Linux(Ubuntu)-Setup)
 + [Windows Setup](https://github.com/shescoding/projects-platform-frontend/wiki/Windows-Setup)
++ [Final Step(Verification)](https://github.com/shescoding/projects-platform-frontend/wiki/Final-Step(Installation-Verification))
