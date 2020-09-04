@@ -1,5 +1,5 @@
 # Installation for Macbook Users
-After finishing this doc you will have VSCode(Optional if you have another code editor),npm, yarn, Node.js, Git, and PostgreSQL installed on your machine.
+After finishing this doc you will have Homebrew, VSCode(Optional if you have another code editor), Node.js, npm(included after installing Node), yarn, Git, and PostgreSQL installed on your machine.
 
 ***
 
@@ -96,6 +96,11 @@ To install Node, open your Terminal, and enter:
 `brew install node`
 
 It will take a few minutes for the download and installation process to complete.
+
+***
+# Install yarn
+
+run `npm i yarn or brew install yarn` in your terminal.
 
 ***
 
