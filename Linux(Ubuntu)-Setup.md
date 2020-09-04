@@ -1,7 +1,7 @@
 # Installation for Linux(Ubuntu) Users
-After finishing this doc you will have VSCode, Node.js, and Git installed on your machine.
+After finishing this doc you will have VSCode(Optional if you have another code editor), Node.js, npm(included in Node), yarn, Git, and PostgreSQL installed on your machine.
 
-## VSCode
+## Installing VSCode
 
 1. Vist [VSCode](https://code.visualstudio.com/?wt.mc_id=adw-brand&gclid=Cj0KCQjw5-TXBRCHARIsANLixNw00R2vbdqnzLml-GvzCgbyqmgcAb9kyRQsC5LAPVS6tuBDZ9ws9pgaAsiLEALw_wcB) to download VSCode.
 1. Launch the installer and follow the onscreen prompts.
@@ -10,7 +10,10 @@ After finishing this doc you will have VSCode, Node.js, and Git installed on you
 
 Once you are done, you can open up a terminal (the Ubuntu App) and type `code` to open VSCode. This may or may not require a restart first. 
 
-## Node.js - Version 10.x
+***
+
+
+## Installing Node.js - Version 10.x
 
 1. Open the Ubuntu app and type `cd ~` to bring you into the Ubuntu FS.
 1. Type `sudo apt-get update`. This will tell Ubuntu's apt tool to update.
@@ -30,12 +33,20 @@ We will also install Node on Windows:
 
 1. Visit <https://nodejs.org/en/download/> and download and run the Windows installer.
 
-## Eslint
+***
+###Installing  Yarn
+1. Please run the following commands to import the repository’s GPG key and add the Yarn APT repository to your system:
+`curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -`
+`echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list`
+2. Then run this line to update your package list, and install Yarn:
+`sudo apt update`
+`apt install --no-install-recommends yarn`
+3. To verify installation, run this line:
+`yarn --version`
 
-1. Search 'windows powershell' in the start menu and open it.
-2. Run `npm i -g eslint` . When finished close windows powershell.
+***
 
-## Git
+## Installing Git
 
 Git is already installed on Ubuntu as it comes built in. VSCode however also uses Git for it's source-control tool to work. But since VSCode is a Windows application, it doesn't know how to use Ubuntu's version of Git. 
 
@@ -66,13 +77,13 @@ The final step here is to add your email and name to the Git config. This will a
 - `git --version`
 - `node --version`
 
+***
 
-
-
-## Install Nodemon
-In Code 301, Nodemon is a tool that is used to restart the server when changes are made in your server code.
+## Install Nodemon(optional)
 
 In your terminal, run npm i -g nodemon. Run the command nodemon --version to confirm proper installation of Nodemon.
+
+***
 
 ## Install PostgreSQL using WSL
 
@@ -146,4 +157,7 @@ You can change `pgstart` to what ever you want, but just be careful you don't ov
   - You should receive the feedback "CREATE DATABASE".
 4. Verify that your databases were created by running `\l` (no semicolon). You should see a list of databases, including `city_explorer`. You should be able to connect to a database by running `\c DATABASE_NAME`, e.g. `\c city_explorer`.
 > If running `\l` puts you into a view with the highlighted word `(END)` at the bottom of your terminal, you can type `q` to escape that view.
-<!-- ### [⇐ Previous](./04_updating_terminal.md) | [Next ⇒](./06_final_steps.md) -->
+
+***
+
+When you are finished installing the Heroku CLI and PostgreSQL, please move [Here](https://github.com/shescoding/projects-platform-frontend/wiki/Final-Step(Installation-Verification)) to complete your final steps
