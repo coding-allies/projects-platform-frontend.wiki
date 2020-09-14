@@ -1,5 +1,8 @@
-Welcome to the projects-platform-frontend wiki!
-1.[Home](https://shescoding/projects-platform-frontend/wiki)
-+ [<FirstPageName>](https://github.com/shescoding/projects-platform-frontend/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/shescoding/projects-platform-frontend/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/shescoding/projects-platform-frontend/wiki/<ThirdPageName>)
+# Welcome to the projects-platform-frontend wiki!  
+
+### Please Pick any of the installation guides for you environment:  
+1. [Mac Setup](https://github.com/shescoding/projects-platform-frontend/wiki/Linux(Ubuntu)-Setup)  
+2. [Linux(Ubuntu) Setup](https://github.com/shescoding/projects-platform-frontend/wiki/<SecondPageName>)  
+3. [Windows Setup](https://github.com/shescoding/projects-platform-frontend/wiki/Windows-Setup)
+4. [Final Step(Installation Verification)](https://github.com/shescoding/projects-platform-frontend/wiki/Final-Step(Installation-Verification))
+
