@@ -218,19 +218,12 @@ You will have a new prompt with additional Git and color-coded features.
 
 ### Install PostgreSQL
 
-
-#### Install with Postgress App
-Postgres.app is a full-featured PostgreSQL installation packaged as a standard Mac app.
-1. Go to https://postgresapp.com/downloads.html  
-2. Download "Postgres.app with all currently supported versions" and start it
-
-#### Install with command line
 You should have already verified that you have Homebrew installed and then use Homebrew to install PostgreSQL.
 
 To install PostgreSQL, open your Terminal, and enter:
 `brew update && brew install postgresql`
 
-This will create a user for you, that matches your logged in user account. Run the `whoami` command in the terminal if you aren't sure what that is. This user has a blank password set as the default.
+This will create a user for you, that matches your logged-in user account. Run the `whoami` command in the terminal if you aren't sure what that is. This user has a blank password set as the default.
 
 *You will need to run this command whenever you first start or restart your computer and open up the terminal in order to start your Postgres server:*
 
@@ -239,6 +232,12 @@ This will create a user for you, that matches your logged in user account. Run t
 If you'd like to shut down your database server, you can run:
 
 `brew services stop postgresql`
+
+#### Install with Postgress App
+Postgres.app is a full-featured PostgreSQL installation packaged as a standard Mac app.
+We need PostgreSQL version 11.
+1. Go to https://postgresapp.com/downloads.html  
+2. Download "Postgres.app with all currently supported versions" and start it.
 
 ### Postico App
 To get an easy interface for PostgreSQL [download Postico App here](https://eggerapps.at/postico/). Things you can do with PostgreSQL in Postico:  
