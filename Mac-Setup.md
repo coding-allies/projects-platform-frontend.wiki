@@ -100,7 +100,7 @@ It will take a few minutes for the download and installation process to complete
 ***
 # Install yarn
 
-run `npm i yarn or brew install yarn` in your terminal.
+run `npm i yarn` or `brew install yarn` in your terminal.
 
 ***
 
