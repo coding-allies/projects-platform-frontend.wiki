@@ -146,4 +146,4 @@ You can change `pgstart` to what ever you want, but just be careful you don't ov
 
 ***
 
-When you are finished installing the Heroku CLI and PostgreSQL, please move [Here](https://github.com/shescoding/projects-platform-frontend/wiki/Final-Step(Installation-Verification)) to complete your final steps
+When you are finished installing the PostgreSQL, please move [Here](https://github.com/shescoding/projects-platform-frontend/wiki/Final-Step(Installation-Verification)) to complete your final steps
