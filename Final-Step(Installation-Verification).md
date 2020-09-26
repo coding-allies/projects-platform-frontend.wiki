@@ -16,6 +16,8 @@
 > If running `\l` puts you into a view with the highlighted word `(END)` at the bottom of your terminal, you can type `q` to escape that view.
 7. Verify the schema file is connected to the database, (run ```\c scproject;``` to go into db, then run ```\d;``` to see if tables are created, lastly run ```SELECT * FROM table-name;``` to check the contents in that table)
 
+You can run `sudo services stop postgresql` to stop the psql server.
+
 ### Run the following commands in your terminal to make sure you have installed VScode(optional), Git, Node, Npm, Yarn:
 - `code --version`(optional)
 - `git --version`
