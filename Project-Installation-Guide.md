@@ -10,7 +10,6 @@ On every step run the command to check that `npm -v`, `node -v` etc.
 Open two(!) windows - one for frontend and one for backend, and do the following:  
 `cd your_path/projects-platform-frontend`<br />
 
-
 ### `yarn`
 
 Installs all the needed dependencies.
@@ -18,6 +17,10 @@ Installs all the needed dependencies.
 ### `yarn build`
 
 Builds the project.
+
+## Add .env file
+Ask @nurmerey or @leyla-li for the gist URL for the .env file. Then add it to the root directory.
+Make sure to setup DATABASE_URL as per instructions in [Final Step](https://github.com/shescoding/projects-platform-frontend/wiki/Final-Step(Installation-Verification))
 
 ## ✨ Start the backend
 
@@ -38,6 +41,5 @@ You will also see any lint errors in the console.
 
 Launches the test runner in the interactive watch mode.<br />
 See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
 
 
