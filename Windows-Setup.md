@@ -64,7 +64,7 @@ To do so, follow the steps below:
 1. This will open **System Properties** > **Advanced**; click on the **Environment Variables...** in the bottom right corner
 1. Under **System Variables** (the bottom half), find the **Path** variable; click **Edit...**
 1. Add `C:\Program Files\PostgreSQL\11\bin` as a new environment variable
-
+1. Restart your terminal.
 The update is successful if running `psql -V` returns `psql (PostgreSQL) 11.9`
 
 ## Postgres User Setup
