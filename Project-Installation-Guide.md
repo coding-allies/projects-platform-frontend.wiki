@@ -1,6 +1,6 @@
 ## Installation guide
 
-### To begin with, make sure you have the following versions of yarn, npm, and Node
+### To begin with, make sure you have the following versions of npm, and Node
 1. `node: v8.16.0` - Feel free to download installer here - https://nodejs.org/en/blog/release/v8.16.0/ <br />
 2. `npm: 6.4.1` - `npm i npm@6.4.1` <br />
 
@@ -19,13 +19,13 @@ Installs all the needed dependencies.
 
 Builds the project.
 
-## Start the backend
+## ✨ Start the backend
 
 ### `yarn server`
 
 Runs the backend server on port 5000.<br />
 
-## Start the frontend
+## ✨ Start the frontend
 ### `yarn start`
 
 Runs the app in the development mode.<br />
