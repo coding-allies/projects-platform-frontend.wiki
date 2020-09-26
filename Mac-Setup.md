@@ -233,7 +233,7 @@ If you'd like to shut down your database server, you can run:
 
 `brew services stop postgresql`
 
-#### Install with Postgress App
+#### Install Postgress App
 Postgres.app is a full-featured PostgreSQL installation packaged as a standard Mac app.
 We need PostgreSQL version 11.
 1. Go to https://postgresapp.com/downloads.html  
