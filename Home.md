@@ -16,3 +16,5 @@
 ### [Project Installation Guide](https://github.com/shescoding/projects-platform-frontend/wiki/Project-Installation-Guide)
 Once you are done setting up your environment follow this wiki to run the project locally.
 
+## Troubleshooting
+[Q & A format troubleshooting here.](https://github.com/shescoding/projects-platform-frontend/wiki/Troubleshooting-Page)
