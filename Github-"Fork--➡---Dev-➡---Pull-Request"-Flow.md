@@ -40,6 +40,7 @@ upstream	https://github.com/shescoding/projects-platform-frontend.git (push)
    - In "File Changes" - make sure all the diffs (red and green changes) look correct. This is a good opportunity to catch extra "console.log" or wrong file or variable names. 
    - In "Conversations":
      - If this PR is has a frontend change - please attached a screenshot that demonstrates it.
+     - `yarn test -u` update snapshot test
      - Shortly summarize the impact of this change, and how you tested it.
      - As someone to review this pull request.  
 ![Screen Shot 2020-09-20 at 4 19 05 pm](https://user-images.githubusercontent.com/3733773/93724766-eecaff00-fb5e-11ea-98bd-9a3fa9560cdc.png)
