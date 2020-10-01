@@ -11,7 +11,7 @@
 1. [Mac Setup](https://github.com/shescoding/projects-platform-frontend/wiki/Mac-Setup)
 2. [Linux - Ubuntu Setup](https://github.com/shescoding/projects-platform-frontend/wiki/Linux(Ubuntu)-Setup)
 3. [Windows Setup](https://github.com/shescoding/projects-platform-frontend/wiki/Windows-Setup)
-4. [Final Step - Verification](https://github.com/shescoding/projects-platform-frontend/wiki/Final-Step(Installation-Verification))
+4. [Database installation](https://github.com/shescoding/projects-platform-frontend/wiki/Database-installation)
 
 ### [Project Installation Guide](https://github.com/shescoding/projects-platform-frontend/wiki/Project-Installation-Guide)
 Once you are done setting up your environment follow this wiki to run the project locally.
