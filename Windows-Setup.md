@@ -99,3 +99,7 @@ To start, stop or restart the PostgreSQL server with the following commands: <br
 - Start: `pg_ctl -D "C:\Program Files\PostgreSQL\11\data" start`
 - Stop: `pg_ctl -D "C:\Program Files\PostgreSQL\11\data" stop`
 - Restart `pg_ctl -D "C:\Program Files\PostgreSQL\11\data" restart`
+
+# Next Step
+
+[Go ahead and install the database next](https://github.com/shescoding/projects-platform-frontend/wiki/Database-installation).
