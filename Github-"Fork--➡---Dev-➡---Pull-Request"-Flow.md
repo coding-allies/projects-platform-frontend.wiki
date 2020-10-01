@@ -29,7 +29,11 @@ upstream	https://github.com/shescoding/projects-platform-frontend.git (push)
 
 ### Create a Pull Request (aka PR)
 1. One way to create a PR is to just use Github App interface "Branch -> Create Pull Request" from the branch you have worked on. [Here is another way of doing it](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork).  
+  
 ![Screen Shot 2020-09-20 at 4 10 49 pm](https://user-images.githubusercontent.com/3733773/93724847-8f212380-fb5f-11ea-8cca-f3abce77dfcb.png)
+![Screen Shot 2020-09-20 at 5 49 06 pm](https://user-images.githubusercontent.com/3733773/94865941-4e44cc80-03f3-11eb-9d11-5b29cce227ad.png)  
+
+ Example PR from fork: https://github.com/shescoding/projects-platform-frontend/pull/129   
 
 2. In the pull request interface that you see in Github:
    - Make sure to look into 2 tabs - **"Conversations"** and **"File Changes"**. 
