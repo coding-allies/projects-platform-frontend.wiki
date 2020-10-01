@@ -146,4 +146,6 @@ You can change `pgstart` to what ever you want, but just be careful you don't ov
 
 ***
 
-When you are finished installing the PostgreSQL, please move [Here](https://github.com/shescoding/projects-platform-frontend/wiki/Final-Step(Installation-Verification)) to complete your final steps
+# Next Step
+
+[Go ahead and install the database next](https://github.com/shescoding/projects-platform-frontend/wiki/Database-installation).
