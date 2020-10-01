@@ -5,6 +5,17 @@ This will be the main flow for open source contributions.
 1. Fork the repo by clicking "Fork" on the top right of this page.
 2. This will start a flow of creating the repo under *your* Github account. This is what we **need** to happen, even if it might seem odd the first time. This is just the traditional way to contribute to open source.
 ![Screen Shot 2020-09-20 at 4 36 04 pm](https://user-images.githubusercontent.com/3733773/93724837-73b61880-fb5f-11ea-9ebb-31381706ab47.png)
+3. `git remote add upstream https://github.com/shescoding/projects-platform-frontend.git`
+4. `git fetch upstream`
+5. `git checkout master`
+6. `git merge upstream/master`
+7. `git remote -v` should show (NOTE: nurmerey is example username. This should be your username in the console instead):
+```
+origin	https://github.com/nurmerey/projects-platform-frontend.git (fetch)
+origin	https://github.com/nurmerey/projects-platform-frontend.git (push)
+upstream	https://github.com/shescoding/projects-platform-frontend.git (fetch)
+upstream	https://github.com/shescoding/projects-platform-frontend.git (push)
+```
 
 ### Dev
 1. Clone the forked repo to your local machine. 
