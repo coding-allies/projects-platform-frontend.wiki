@@ -8,6 +8,7 @@
   **For Mac**: `quit` and then `psql -d scproject -f YOUR_FILE/PATH/TO/schema.sql;`   
   **For Windows**:   
     - from `scproject=#` run `\i YOUR_FILE/PATH/TO/projects-platform-frontend/server/data/schema.sql; `  
+    - IMPORTANT: make sure your slashes are backward slash for `\i` and forward slash for the path `YOUR_FILE/PATH/TO/projects-platform-frontend/server/data/schema.sql; `. Otherwise you will see "Permission Denied" error!
  - you should see something like:
 ```
 DROP TABLE
